@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Marketing Consultation</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f9;
+  padding: 30px;
+}
+.container {
+  max-width: 450px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+}
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 18px;
+  box-sizing: border-box;
+}
+button {
+  width: 100%;
+  padding: 14px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Free Marketing Consultation</h1>
+<p>Fill out the form. Our team will contact you.</p>
+
+<form id="lead-form">
+
+<label>Name</label>
+<input type="text" name="name" required>
+
+<label>Email</label>
+<input type="email" name="email" required>
+
+<label>Phone Number</label>
+<input type="tel" name="phone" required>
+
+<label>Business Name</label>
+<input type="text" name="business" required>
+
+<button type="submit">Submit</button>
+
+<p id="message"></p>
+
+</form>
+</div>
+
+<script>
+document.getElementById("lead-form")
+.addEventListener("submit", function(event) {
+  event.preventDefault();
+  document.getElementById("message").textContent =
+  "Form Submitted Successfully!";
+  this.reset();
+});
+</script>
+
+</body>
+</html>
